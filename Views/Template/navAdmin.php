@@ -42,45 +42,31 @@
                 </li>
 
                 <li class="nav-item">
-                    <a href="<?= base_url(); ?>/categorias" class="nav-link">
-                        <i class="fas fa-tags nav-icon"></i>
-                        <p>Categorias</p>
-                    </a>
-                </li>
-
-                <li class="nav-item">
-                    <a href="<?= base_url(); ?>/ventas/registrar" class="nav-link">
-                        <i class="nav-icon fas fa-dollar-sign"></i>
-                        <p>Venta de servicio</p>
-                    </a>
-                </li>
-
-                <li class="nav-item">
                     <a href="#" class="nav-link">
-                        <i class="nav-icon fas fa-cash-register"></i>
+                        <i class="nav-icon fas fa-store"></i>
                         <p>
-                            Caja
+                            Productos
                             <i class="fas fa-angle-left right"></i>
                             <span class="badge badge-info right">3 </span>
                         </p>
                     </a>
                     <ul class="nav nav-treeview">
                         <li class="nav-item">
-                            <a href="<?= base_url(); ?>/cajas" class="nav-link">
+                            <a href="<?= base_url(); ?>/productos" class="nav-link">
                                 <i class="far fa-circle nav-icon"></i>
-                                <p>Apertura y Cierre</p>
+                                <p>Productos</p>
                             </a>
                         </li>
                         <li class="nav-item">
-                            <a href="<?= base_url(); ?>/gastos" class="nav-link">
+                            <a href="<?= base_url(); ?>/categorias" class="nav-link">
                                 <i class="far fa-circle nav-icon"></i>
-                                <p>Gastos</p>
+                                <p>Categorias</p>
                             </a>
                         </li>
                         <li class="nav-item">
-                            <a href="<?= base_url(); ?>/convenios" class="nav-link">
+                            <a href="<?= base_url(); ?>/medidas" class="nav-link">
                                 <i class="far fa-circle nav-icon"></i>
-                                <p>Convenios</p>
+                                <p>Medidas</p>
                             </a>
                         </li>
                     </ul>
