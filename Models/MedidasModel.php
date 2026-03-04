@@ -1,7 +1,11 @@
 <?php
 class MedidasModel extends Query {
-    public function selectMedidas() {
-        $sql = "SELECT * FROM medidas ORDER BY id_medida DESC";//  WHERE medida_estado != 0 
+    public function selectMedidas(int $estado = null) {
+        $where = "";
+        if($estado !== null){
+            $where = " WHERE medida_estado = $estado ";
+        }
+        $sql = "SELECT * FROM medidas $where ORDER BY id_medida DESC";
         return $this->selectAll($sql);
     }
 
