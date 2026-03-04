@@ -1,7 +1,12 @@
 <?php
 class CategoriasModel extends Query {
-    public function selectCategorias() {
-        $sql = "SELECT * FROM categorias ORDER BY id_categoria DESC";//  WHERE categoria_estado != 0 
+
+    public function selectCategorias(int $estado = null) {
+        $where = "";
+        if($estado !== null){
+            $where = " WHERE categoria_estado = $estado ";
+        }
+        $sql = "SELECT * FROM categorias $where ORDER BY id_categoria DESC";
         return $this->selectAll($sql);
     }
 
