@@ -35,13 +35,6 @@
                 </li>
 
                 <li class="nav-item">
-                    <a href="<?= base_url(); ?>/cajas" class="nav-link">
-                        <i class="fas fa-cash-register nav-icon"></i>
-                        <p>Cajas</p>
-                    </a>
-                </li>
-
-                <li class="nav-item">
                     <a href="#" class="nav-link">
                         <i class="nav-icon fas fa-store"></i>
                         <p>
@@ -71,42 +64,39 @@
                         </li>
                     </ul>
                 </li>
-                
-                <li class="nav-item">
-                    <a href="<?= base_url(); ?>/ventas" class="nav-link">
-                        <i class="nav-icon fas fa-list"></i>
-                        <p>Ventas</p>
-                    </a>
-                </li>
 
-                <!--Seguir desde el recurso 89 Para seguir configurando los roles-->
                 <li class="nav-item">
                     <a href="#" class="nav-link">
-                        <i class="nav-icon fas fa-user"></i>
+                        <i class="nav-icon fas fa-cash-register"></i>
                         <p>
-                            Usuarios
+                            Ventas
                             <i class="fas fa-angle-left right"></i>
-                            <span class="badge badge-info right">2 </span>
+                            <span class="badge badge-info right">3 </span>
                         </p>
                     </a>
                     <ul class="nav nav-treeview">
                         <li class="nav-item">
-                            <a href="<?= base_url(); ?>/usuarios" class="nav-link">
+                            <a href="<?= base_url(); ?>/Ventas/registrar_venta" class="nav-link">
                                 <i class="far fa-circle nav-icon"></i>
-                                <p>Usuarios</p>
+                                <p>Registrar Venta</p>
                             </a>
                         </li>
-
                         <li class="nav-item">
-                            <a href="<?= base_url(); ?>/roles" class="nav-link">
+                            <a href="<?= base_url(); ?>/facturas" class="nav-link">
                                 <i class="far fa-circle nav-icon"></i>
-                                <p>Roles</p>
+                                <p>facturas</p>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="<?= base_url(); ?>/cajas" class="nav-link">
+                                <i class="far fa-circle nav-icon"></i>
+                                <p>Cajas</p>
                             </a>
                         </li>
                     </ul>
                 </li>
 
-                <li class="nav-item">
+                <li class="nav-item justify-content-end">
                     <a href="<?= base_url(); ?>/login/logout" class="nav-link bg-info active">
                     <i class="nav-icon fas fa-power-off"></i>
                         <p>Cerrar Sesión</p>
